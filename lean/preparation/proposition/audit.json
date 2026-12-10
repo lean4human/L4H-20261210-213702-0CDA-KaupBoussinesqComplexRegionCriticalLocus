@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Degree six together with six distinct roots excludes repeated roots of the original polynomial. The separation polynomial can still have repeated roots.",
+      "clause": "polynomial-family",
+      "conclusion": "All critical-point and critical-value conclusions are under these three hypotheses on the polynomial, with the multiplier absorbed into the potential.",
+      "definitions": "Polynomial ℝ, Monic, natDegree and evaluation encode the real coefficient ring, leading coefficient, degree and six roots respectively.",
+      "dependencies": "The root-count interpretation uses elementary polynomial degree and root theory. The reference to eigenvalues of a polynomial in Section 4.4 means its roots.",
+      "hypotheses": "Section 4.1 requires monicity and Section 4.4 fixes degree six, six distinct real roots and the constant multiplier equal to one. Each is represented.",
+      "nonvacuity": "The product of the six factors with roots one through six is a monic real polynomial of degree six satisfying all the assumed root conditions.",
+      "quantifiers": "The outer universal quantifier ranges over every real polynomial. The existence of six injectively indexed real roots is a condition on that polynomial.",
+      "scope_and_credit": "Bolsinov, Konyaev and Matveev give the polynomial family in Section 4.4, lines 1567–1571, with monicity inherited from Section 4.1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The recurrence is polynomial for every real w,z, including the discriminant boundary. No division by the discriminant occurs in the potentials.",
+      "clause": "matrix-potential",
+      "conclusion": "After the six updates the pair g consists of the linear and constant coefficients of the remainder. Cayley–Hamilton gives the matrix identity stated in the manuscript.",
+      "definitions": "The companion matrix has characteristic polynomial s squared plus w times s plus z. Multiplication by s modulo this polynomial sends the coefficient pair A,B to B minus wA, minus zA.",
+      "dependencies": "The correspondence relies on Horner evaluation and the companion matrix characteristic identity described by the Section 4.1 matrix and potential formula.",
+      "hypotheses": "The multiplier equals one and the leading coefficient equals one, so the initial pair zero, one is exactly the leading constant for Horner evaluation.",
+      "nonvacuity": "The monic quadratic divisor always admits a unique remainder. The off-diagonal entry of M is one, so the matrices M and I are linearly independent.",
+      "quantifiers": "The potential coefficients are calculated for each polynomial and each pair of real base coordinates, using the same six Horner updates.",
+      "scope_and_credit": "Section 4.1, lines 1282–1287 and 1334–1339, supplies the matrix and potential. The explicit remainder recurrence is the formal encoding of that definition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero or nonzero momentum components are all admitted. The map is polynomial even where its restriction to the open complex-eigenvalue region ends.",
+      "clause": "real-momentum-map",
+      "conclusion": "Both kinetic polynomials, their factors of one half and the signs of the potentials match the two source integrals, so the real map has the correct values.",
+      "definitions": "The components are h and f respectively. The first adds the linear remainder coefficient and the second subtracts the constant remainder coefficient.",
+      "dependencies": "The explicit quadratic expressions and potential signs follow from Section 4.1, lines 1301–1309 and 1328–1331. The preceding clause supplies g.",
+      "hypotheses": "The kinetic terms in Section 4.1 use p1 and p2 for the covectors corresponding to w and z. The frozen variables pW and pZ are those real coordinates.",
+      "nonvacuity": "The cotangent bundle over the real plane is represented by four independent real coordinates. Every real coordinate tuple gives a well-defined pair of values.",
+      "quantifiers": "The momentum map is defined on the four real canonical coordinates at every phase point, and its ordered pair of real values is used throughout.",
+      "scope_and_credit": "The authors specify the commuting Hamiltonian and first integral. Their Section 4.4 retains these separation formulas for the sixth-degree family.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The discriminant zero curve and the positive-discriminant region are outside the selected open domain. Strict positivity of the imaginary part holds inside.",
+      "clause": "open-region-and-root",
+      "conclusion": "The Lean region is the real cotangent region with two nonreal conjugate eigenvalues. The fixed upper root selects one member of each such pair uniquely.",
+      "definitions": "The upper eigenvalue is represented by its real part minus w over two and its positive imaginary part the square root of four z minus w squared over two.",
+      "dependencies": "The quadratic formula for the characteristic polynomial and positivity of the real square root yield the displayed pair of eigenvalues from equation (28).",
+      "hypotheses": "Section 4.2, lines 1430–1432, states the strict negative discriminant and conjugate separation coordinates. Section 4.4 uses the same separation formulas.",
+      "nonvacuity": "The base point w equal to zero and z equal to one belongs to the region. Either real momentum is unrestricted and the upper root there is the imaginary unit.",
+      "quantifiers": "The subsequent pointwise quantifier includes every x in the open region. Both real momenta remain arbitrary because the region condition only constrains w,z.",
+      "scope_and_credit": "The source defines this region in Sections 4.1 and 4.2. The present target asks the singularities subquestion of Problem 22 within this region.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both momenta may vanish or be nonzero inside U, and the condition classifies them without imposing regularity of a separation-polynomial root. The boundary curve is outside U.",
+      "clause": "pointwise-critical-classification",
+      "conclusion": "The proposition supplies the critical-point classification by zero original momenta and the two reality conditions. It asserts zero derivative, hence rank zero, and gives the value as the two real parts.",
+      "definitions": "Critical means that the real Fréchet derivative into the real plane is not surjective. The quantities d and criticalF are the complex derivative and root times that derivative minus the polynomial value.",
+      "dependencies": "The source separation identity in Section 4.2 and the companion-matrix formulas give the classification problem a concrete real smooth model. Establishing the asserted differential classification is a proof obligation.",
+      "hypotheses": "The momentum map of the previous clauses is smooth as a polynomial map. Restriction to an open region has the same differential, and the upper root is nonreal there.",
+      "nonvacuity": "The eligible polynomial family and U are nonempty. The equivalence tests each phase point even for a polynomial whose critical set happens to be empty.",
+      "quantifiers": "Every real phase point in U is covered under every eligible polynomial. The pointwise equivalence includes both necessity and sufficiency, with a dependent conclusion for every critical point.",
+      "scope_and_credit": "Problem 22 asks what the singularities are, and Problem 11 provides the precise critical-point and value analogue. The rank-zero formula is the proposed answer in Lean, with the authors credited for the question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Roots of multiplicity two or greater satisfy the identical vanishing conditions. Real roots are excluded and a lower-half-plane root has its conjugate in the upper half-plane.",
+      "clause": "critical-value-equivalence",
+      "conclusion": "The equivalence asserts both that each critical value gives a multiple nonreal root and that every real level having such a root is attained at a critical point in U.",
+      "definitions": "The left is exactly membership in the image of the restricted critical locus. The right uses simultaneous vanishing of the separation polynomial and its formal derivative to express multiplicity at least two.",
+      "dependencies": "Section 4.2 gives the separated squared-momentum formula and Problem 11 explicitly asks about multiple nonreal roots. The same polynomial formula is inherited by the sixth-degree case.",
+      "hypotheses": "The polynomial and both level parameters are real, so the complex separation polynomial has real coefficients. Its degree is six with leading coefficient minus one.",
+      "nonvacuity": "The quantifier includes all real pairs, including levels with empty fibers. The polynomial is never identically zero, and the existential image condition makes attainability part of the assertion.",
+      "quantifiers": "The statement ranges over every pair of real levels. The left existential quantifies a real critical phase point and the right existential a complex root in the upper half-plane.",
+      "scope_and_credit": "The original authors posed the critical-value characterization in the fifth-degree analogue and retained the formulas for Problem 22. The separate bifurcation question concerns fiber topology and degeneration.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The construction admits every real E,J including zero. It preserves degree six even when the lower coefficients cancel, and allows any multiplicity of a root.",
+      "clause": "separation-polynomial",
+      "conclusion": "Evaluation at a complex root and evaluation of its derivative impose the simultaneous equations required by the multiple-root criterion.",
+      "definitions": "The real coefficients are mapped into the complex field. The product of the constant polynomial E and the indeterminate, minus the constant J and complex c, gives exactly the displayed expression.",
+      "dependencies": "The sign and level order come from the separated equations on Section 4.2 page 29 and the explicit polynomial under Problem 11 on page 30.",
+      "hypotheses": "Both levels are real and the original c is monic of degree six, so the complex polynomial retains real coefficients and has leading coefficient minus one.",
+      "nonvacuity": "Every real pair determines a unique nonzero separation polynomial. The formula remains meaningful whether the corresponding phase-space level is singular, regular or empty.",
+      "quantifiers": "For each arbitrary real pair E,J the separation polynomial is constructed from the same universally quantified polynomial c.",
+      "scope_and_credit": "The authors give the formula on lines 1397–1398 and 1441–1445, and Section 4.4 imports it unchanged apart from the degree of c.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b0a4c107f0e9b1827de0cbe73b4d4e6e2de8252089eb6b6833db3364cac7a188",
+  "repository": "lean4human/L4H-20261210-213702-0CDA-KaupBoussinesqComplexRegionCriticalLocus",
+  "reviewer_operation": "site-review-i74gyIGR0N2MUpJ1ANi1dZ0GDno1ExwGDjL2BgU-J4w",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed November 28, 2026 preprint directly poses the singularities and bifurcations questions in Problem 22. Section 4.4 carries over the Section 4.2 formulas with sixth degree and six distinct real roots. The seven clauses account for the polynomial hypotheses, full real phase domain, companion potential, both integral signs, strict complex region, critical-point classification including ranks and images, and the critical-value equivalence for all real levels. Problem 11 states the corresponding singularities question concretely. Problem 12 and the explicit second question of Problem 22 preserve the independent fiber-topology and degeneration task. The proposed classification is the positive formal answer to the selected open subquestion. The original authors and version are correctly credited.",
+  "source_digest": "f7f9017b5e80d741e452bcdda1033d5e1ee1b7aea1bc77a35c9149bc71e9937f",
+  "target_id": "proposition"
+}
