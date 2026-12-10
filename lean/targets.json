@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-213702-0CDA-KaupBoussinesqComplexRegionCriticalLocus",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every polynomial $c$ satisfying the assumptions, determine all critical points of $\\Phi|_U$, their differential ranks, and the value of $\\Phi$ at each critical point.\n\nGive a necessary and sufficient condition for a phase point $(w,z,p_w,p_z)\\in U$ to be critical. For arbitrary $(E,J)\\in\\mathbb R^2$, determine whether $(E,J)$ is a critical value of $\\Phi|_U$ exactly when $P_{E,J}$ has a multiple nonreal root.",
+          "title": "Kaup–Boussinesq critical points and values in the nonreal-root region",
+          "value": "The critical points and values identify exactly which levels of the Kaup–Boussinesq finite-dimensional reduction contain a momentum-map singularity in the region of conjugate eigenvalues. The classification relates rank loss in real canonical coordinates to multiple nonreal roots of the separation polynomial. It supplies the singular levels needed to study changes of the Liouville fibers."
+        },
+        "zh": {
+          "statement": "对每个满足假设的 $c$，确定 $\\Phi|_U$ 的所有临界点、这些点处微分的秩，以及每个临界点的动量映射值。\n\n给出相点 $(w,z,p_w,p_z)\\in U$ 为临界点的充要条件。对任意 $(E,J)\\in\\mathbb R^2$，判定 $(E,J)$ 是 $\\Phi|_U$ 的临界值是否等价于 $P_{E,J}$ 存在非实重根。",
+          "title": "Kaup–Boussinesq 系统在非实根区域的临界点与临界值",
+          "value": "临界点与临界值的分类可准确找出 Kaup–Boussinesq 有限维约化中哪些能级在共轭特征值区域含有动量映射奇点。它把实正则坐标中的微分降秩与分离多项式的非实重根联系起来，为研究刘维尔纤维的变化确定相关奇异能级。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Alexey V. Bolsinov",
+          "Andrey Yu. Konyaev",
+          "Vladimir S. Matveev"
+        ],
+        "locator": "arXiv:2611.39065v1, Section 4.4, Problem 22 (singularities), p. 33. System in Section 4.1, pp. 27–28. Complex case and critical-locus counterpart in Section 4.2, Problem 11, p. 30.",
+        "path": "README.md",
+        "prior_credit": "Bolsinov, Konyaev, and Matveev posed Problem 22 and specified the reduction and its separation formulas. Their Problem 11 asks the corresponding critical-point and critical-value question for KdV.",
+        "revision": "b22f163fcd963a9a994997a041b4f69eb8eb61b5",
+        "sha256": "f7f9017b5e80d741e452bcdda1033d5e1ee1b7aea1bc77a35c9149bc71e9937f"
+      },
+      "state": "preparing",
+      "target_digest": "3634e602779cf3d5106e05174ea6322c33e4283cad096a0dc2e27e0b65129a6e"
+    }
+  }
 }
