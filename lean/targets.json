@@ -24,6 +24,30 @@
           "value": "临界点与临界值的分类可准确找出 Kaup–Boussinesq 有限维约化中哪些能级在共轭特征值区域含有动量映射奇点。它把实正则坐标中的微分降秩与分离多项式的非实重根联系起来，为研究刘维尔纤维的变化确定相关奇异能级。"
         }
       },
+      "review": {
+        "boundary_cases": "The discriminant-zero curve lies outside the open region. Zero momenta, empty critical loci, arbitrary real levels and multiple nonreal roots of any multiplicity at least two are covered.",
+        "correspondence": {
+          "conclusion": "The frozen positive proposition classifies the entire critical locus, gives zero differential and both integral values there, and equates the critical image with the real levels possessing a multiple nonreal separation root.",
+          "correspondence": "The root coordinates are a representation of the companion matrix eigenvalue formula. The derivative is that of the polynomial momentum map on an open subset. The separation polynomial is exactly the source formula, with conjugation allowing its nonreal-root criterion to use the upper half-plane.",
+          "definitions": "The real phase space is the cotangent bundle over the real plane with the displayed quadratic integral pair and companion matrix potential. The Horner recurrence computes the two remainder coefficients, and the upper eigenvalue represents the conjugate nonreal pair.",
+          "hypotheses": "The polynomial is real, monic, degree six with six distinct real roots. The constant multiplier is one and the discriminant of the companion matrix is strictly negative on the full real momentum region.",
+          "reviewer": "site-review-i74gyIGR0N2MUpJ1ANi1dZ0GDno1ExwGDjL2BgU-J4w",
+          "scope": "The independent singularities subquestion of Problem 22 is selected. Its second question about bifurcations is independently stated and corresponds to Problem 12, concerning singular fibers and their degeneration. The discriminant boundary contact of Problem 21 has its own coordinate.",
+          "source_statement": "Section 4.4, Problem 22, page 33, explicitly asks about singularities and bifurcations in the complex case. The singularities question is specified by the inherited formulas and the explicit critical-locus analogue in Section 4.2, Problem 11."
+        },
+        "dependencies": "Section 4.1 defines the matrix, quadratic terms and potentials. Section 4.2 supplies equation (28), the separated momentum identities and Problem 11. Section 4.4 retains these formulas for its sixth-degree family. Formal proof and target elaboration remain for server and repository CI.",
+        "domains": "Real polynomials and the entire real four-coordinate cotangent phase space, restricted by strict negative discriminant. Integrals and levels stay real. Complex numbers encode conjugate eigenvalues and roots of the separation polynomial.",
+        "evidence": {
+          "audit_sha256": "c71f90e05fb5398f938315e1b77a7da76145f28f7a425cf3eaa31330861f40b7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b0a4c107f0e9b1827de0cbe73b4d4e6e2de8252089eb6b6833db3364cac7a188"
+        },
+        "nonvacuity": "A product of six distinct real linear factors satisfies the polynomial hypotheses, and w equal to zero with z equal to one lies in the open region. The statements classify every eligible polynomial and all phase points and levels, whether singular or regular.",
+        "preparer": "site-publication-b22f163fcd963a9a994997a041b4f69eb8eb61b5",
+        "reviewer": "site-review-i74gyIGR0N2MUpJ1ANi1dZ0GDno1ExwGDjL2BgU-J4w",
+        "source_sha256": "f7f9017b5e80d741e452bcdda1033d5e1ee1b7aea1bc77a35c9149bc71e9937f",
+        "target_digest": "3634e602779cf3d5106e05174ea6322c33e4283cad096a0dc2e27e0b65129a6e"
+      },
       "source": {
         "authors": [
           "Alexey V. Bolsinov",
@@ -36,7 +60,7 @@
         "revision": "b22f163fcd963a9a994997a041b4f69eb8eb61b5",
         "sha256": "f7f9017b5e80d741e452bcdda1033d5e1ee1b7aea1bc77a35c9149bc71e9937f"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "3634e602779cf3d5106e05174ea6322c33e4283cad096a0dc2e27e0b65129a6e"
     }
   }
